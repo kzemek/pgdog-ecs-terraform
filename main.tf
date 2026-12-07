@@ -151,7 +151,7 @@ resource "aws_ecs_task_definition" "pgdog" {
       # Init container to fetch secrets and create config files
       {
         name       = "init-config"
-        image      = "public.ecr.aws/docker/library/alpine:3.19"
+        image      = "public.ecr.aws/docker/library/alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
         essential  = false
         entryPoint = ["/bin/sh", "-c"]
 
